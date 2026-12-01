@@ -51,13 +51,13 @@
       <article class="doc-body">
         <span class="eyebrow">Privacy Policy</span>
         <h1>Privacy Policy – Mowa</h1>
-        <p class="doc-meta">Last updated: August 2026</p>
+        <p class="doc-meta">Last updated: November 2026</p>
 
         <section id="overview">
           <h2>Overview</h2>
           <p>
-            Mowa is an Application that acts as an AI-powered career companion — helping users
-            set goals, track daily tasks, and hold ongoing conversations with an AI assistant about their
+            Mowa is an AI-powered career companion — helping users
+            set goals, plan long-term projects, track daily tasks, and hold ongoing conversations with an AI assistant about their
             general progress ranging anywhere from personal development to professional growth. This Privacy Policy explains what data Mowa collects, how it
             is used, and how it is stored.
           </p>
@@ -70,8 +70,12 @@
             <li><strong>Account information</strong> — the email address you use to register and sign in.</li>
             <li><strong>Google Sign-In information</strong> — if you choose to sign in with Google, we receive your name, email address, and profile picture URL from Google, used to create and authenticate your account.</li>
             <li><strong>Onboarding responses</strong> — the goals, context, and preferences you provide when setting up your profile, used to personalize your plan.</li>
-            <li><strong>Task and plan data</strong> — the daily tasks, weekly plans, and completion status generated for and by you.</li>
+            <li><strong>Task and plan data</strong> — the daily tasks, weekly plans, reminders, side quests, and completion status generated for and by you.</li>
             <li><strong>Chat messages</strong> — the conversations you have with Mowa's AI assistant, stored so the assistant can maintain context across sessions.</li>
+            <li><strong>Time zone</strong> — your device's time zone, used to schedule nudges and plan your days in your local time.</li>
+            <li><strong>Memory and derived information</strong> — from your onboarding and chats, Mowa derives and stores information such as your projects, skills, learning topics, interests, daily and weekly summaries of your progress, and your long-term goals ("threads") with their milestones and actions. You can view, edit and delete much of this in the Memory tab.</li>
+            <li><strong>Subscription information</strong> — if you subscribe to the optional paid tier, Google Play processes your payment. We receive your subscription status and a purchase token from Google Play to verify it. We do not receive your card details.</li>
+            <li><strong>Voice features</strong> — dictation uses Android's on-device speech recognition (Android 12 and above), so your audio is processed on your device and is not sent to our servers; only the text you choose to send reaches us. Read-aloud uses your device's text-to-speech engine, and some voices may need an internet connection, handled by the engine's provider.</li>
             <li><strong>Push notification token</strong> — a device-specific Firebase Cloud Messaging (FCM) token, used to deliver notifications such as daily nudges and plan updates.</li>
             <li><strong>Basic device and usage data</strong> — information such as app version and general usage patterns, used for debugging and improving the app.</li>
             <li><strong>Device and advertising identifiers</strong> — when you choose to watch a rewarded video ad to earn extra usage credits, our ad partner (Unity Technologies, via Unity Ads / LevelPlay) may collect device identifiers (such as the Android Advertising ID), general device information, and general, non-precise location signals derived from your IP address, used to serve and measure the ad and to confirm ad completion for reward purposes. Where applicable (for example, under GDPR), whether ads are personalized depends on the consent choice you make; otherwise ads are served non-personalized. We do not share precise GPS location with Unity.</li>
@@ -90,10 +94,11 @@
             <li>Generate and adjust your personalized task and weekly plans</li>
             <li>Power conversations with Mowa's AI assistant, including remembering prior context</li>
             <li>Send relevant notifications (e.g. daily nudges, plan updates)</li>
+            <li>Verify your subscription and apply usage limits</li>
             <li>Improve the app's functionality and reliability</li>
           </ul>
           <p>
-            Chat messages and task data may be processed by third-party AI model providers strictly to
+            Chat messages, memory and task data may be processed by third-party AI model providers strictly to
             generate responses and plan content on Mowa's behalf. See "Third-Party Services" below for
             how each provider currently in use handles this data.
           </p>
@@ -102,8 +107,15 @@
         <section id="data-storage">
           <h2>Data Storage</h2>
           <p>
-            Data is stored securely on a backend server and transmitted using secure HTTPS connections.
-            Authentication uses secure token-based sessions.
+            Your data is stored on servers in the European Union. Our application server runs on
+            Oracle Cloud Infrastructure in Amsterdam, the Netherlands, and our database is hosted by
+            Aiven, also in Amsterdam. Until it is retired, a secondary application server on Render in
+            Frankfurt, Germany, serves older versions of the app. Data is transmitted using secure HTTPS
+            connections, and authentication uses secure token-based sessions.
+          </p>
+          <p>
+            Some of the services listed below, such as AI model providers, email delivery, push
+            notifications and advertising, may process data outside the European Union.
           </p>
         </section>
 
@@ -115,8 +127,12 @@
           <ul>
             <li><strong>Firebase Cloud Messaging (Google)</strong> — used to deliver push notifications.</li>
             <li><strong>Brevo</strong> — used to send one-time passcodes (OTPs) to your email address for sign-in verification. Your email address is shared with Brevo solely for this purpose.</li>
-            <li><strong>AI Model Providers:</strong> Mowa uses OpenRouter to route chat and plan-generation requests to a small set of individually vetted large language model providers — DeepInfra, Venice, Deka LLM, and SiliconFlow, used as the primary path to power the chat assistant and generate task/plan content. Google Gemini is used as a fallback provider when the primary path is unavailable. Data sent to any of these providers is used solely to generate a response to your request, is not retained by the provider beyond that purpose, and is not used to train their models</li>
+            <li><strong>AI Model Providers:</strong> Mowa uses OpenRouter to route chat and plan-generation requests to a small set of vetted large language model providers, currently Amazon Bedrock, Cohere, DeepInfra, DekaLLM, Pearl Research and Venice, used as the primary path to power the chat assistant and generate task/plan content. Google Gemini (paid API tier) is used as a fallback provider when the primary path is unavailable. Data sent to these providers is used to generate a response to your request and is not used to train their models. Some providers may temporarily retain prompts and responses, solely to detect and prevent abuse. Google may retain Gemini prompts and outputs for up to 55 days for the same purpose. Please avoid putting passwords or highly sensitive information into chat.</li>
             <li><strong>Google Sign-In</strong> — used as an optional authentication method. We receive basic profile information (name, email, profile picture) from your Google account solely to create and verify your account.</li>
+            <li><strong>Oracle Cloud Infrastructure (Oracle)</strong> — hosts our application server (Amsterdam, Netherlands).</li>
+            <li><strong>Aiven</strong> — hosts our database (Amsterdam, Netherlands).</li>
+            <li><strong>Render</strong> — hosts a secondary application server (Frankfurt, Germany) that serves older versions of the app until it is retired.</li>
+            <li><strong>Google Play Billing (Google)</strong> — processes payments for the optional paid tier. Google handles your payment details; we receive only your subscription status and a purchase token.</li>
             <li><strong>Unity Ads (Unity Technologies)</strong> — used to serve optional rewarded video ads that let users unlock additional chat usage. To maximize ad fill, Unity may work with a network of certified advertising partners (mediated through Unity LevelPlay) to serve ads in the app. The current list of authorized sellers is published at
             <a href="../app-ads.txt">intricatelabs.site/app-ads.txt</a>. Before showing ads, we ask for your privacy choice directly within the app; depending on your region and your choice, ads may be personalized or non-personalized, or you may be able to opt out of the sale/sharing of your data for advertising purposes. Unity and its mediated partners may collect device identifiers and general location signals for ad delivery and fraud prevention. See Unity's <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a> for details on their retention and handling of this data, or their data subject request process for Unity-specific data requests.</li>
           </ul>
@@ -155,6 +171,15 @@
             Your account data, tasks, plans, and chat history are retained for as long as your account
             is active, since Mowa's core value depends on remembering context over time. You can request
             deletion of your data at any time — see the link below.
+          </p>
+          <p>
+            Database backups are kept for up to 14 days. When you delete your account in the app, your data
+            is removed from our live database as soon as you confirm. Sign-in codes and ad reward records are
+            cleared by a daily cleanup within 48 hours, backups expire within 14 days, and signed-out session
+            token records (a token ID and expiry, used to block reuse of old sign-in tokens) and any reports
+            you submitted about AI content are deleted within 30 days. Copies of prompts and responses that
+            AI model providers retain for abuse monitoring are held under those providers' own policies and
+            retention periods, so we cannot delete them on your behalf.
           </p>
         </section>
 
